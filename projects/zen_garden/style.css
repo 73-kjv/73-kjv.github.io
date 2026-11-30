@@ -74,6 +74,7 @@ button:focus,
 input:focus {
 outline: 3px solid var(--focus);
 outline-offset: 3px;
+}
 
 .skip-link,
 body > a:first-child {
@@ -113,8 +114,8 @@ footer { grid-area: footer; }
 padding: 3rem 1.5rem;
 }
 
-#news #events { padding-left: max(1.5rem, calc((100vw - 70rem) / 2)); }
-{ padding-right: max(1.5rem, calc((100vw - 70rem) / 2)); }
+#news { padding-left: max(1.5rem, calc((100vw - 70rem) / 2)); }
+#events { padding-right: max(1.5rem, calc((100vw - 70rem) / 2)); }
 #disclaimer {
 background: var(--ink);
 color: var(--paper);
@@ -122,6 +123,7 @@ padding: 1rem 1.5rem;
 text-align: center;
 font-size: 1.125rem;
 font-weight: bold;
+}
 #disclaimer p {
 margin: 0;
 }
