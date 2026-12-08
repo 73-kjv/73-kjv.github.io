@@ -13,7 +13,7 @@ body {
         "foot foot" auto / 200px 1fr;
 }
 
-@media (max-width: narrower) {
+@media (max-width: 400px) {
   body {
     grid: "head" auto
           "menu" auto
